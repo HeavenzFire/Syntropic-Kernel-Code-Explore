@@ -1,0 +1,5 @@
+{
+  "name": "Syntropic Kernel Code Explorer",
+  "description": "A web-based file explorer to view the core structure and code of the Syntropic Kernel v1.2, a unified coherence operating system. This interface provides a clean, readable presentation of the foundational Python code.",
+  "requestFramePermissions": []
+}
